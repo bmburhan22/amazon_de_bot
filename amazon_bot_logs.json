@@ -1,0 +1,266 @@
+[
+  {
+    "step": "bot_start",
+    "status": "started",
+    "timestamp": "2025-08-31T20:58:13.553239",
+    "details": "Starting bot for ziemanneckehard@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "sign_in",
+    "status": "started",
+    "timestamp": "2025-08-31T20:58:15.566607",
+    "details": "Login for ziemanneckehard@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "sign_in",
+    "status": "success",
+    "timestamp": "2025-08-31T20:58:21.682728",
+    "details": "Signed in as ziemanneckehard@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "started",
+    "timestamp": "2025-08-31T20:58:21.684729",
+    "details": "Browsing 5 products",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "browsing",
+    "timestamp": "2025-08-31T20:58:36.773882",
+    "details": "Product B0C7ZRRLH4",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "browsing",
+    "timestamp": "2025-08-31T20:58:45.171359",
+    "details": "Product B00R3Z49G6",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "wishlist",
+    "status": "skipped",
+    "timestamp": "2025-08-31T20:58:46.397474",
+    "details": "Item B00R3Z49G6 already in wishlist",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "browsing",
+    "timestamp": "2025-08-31T20:58:54.039653",
+    "details": "Product B07YX8NSTD",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "browsing",
+    "timestamp": "2025-08-31T20:59:01.708971",
+    "details": "Product B0B6VJL1WQ",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "browsing",
+    "timestamp": "2025-08-31T20:59:07.558725",
+    "details": "Product B07BDV7PDL",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "wishlist",
+    "status": "skipped",
+    "timestamp": "2025-08-31T20:59:08.774064",
+    "details": "Item B07BDV7PDL already in wishlist",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "completed",
+    "timestamp": "2025-08-31T20:59:08.776064",
+    "details": "Browsed 5 products",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "cancel_prime",
+    "status": "started",
+    "timestamp": "2025-08-31T20:59:08.777064",
+    "details": "Cancelling Prime",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "cancel_prime",
+    "status": "skipped",
+    "timestamp": "2025-08-31T20:59:11.631385",
+    "details": "No Prime found",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "bot_execution",
+    "status": "completed",
+    "timestamp": "2025-08-31T20:59:11.633386",
+    "details": "All tasks done for ziemanneckehard@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "bot_start",
+    "status": "started",
+    "timestamp": "2025-08-31T20:59:13.004539",
+    "details": "Starting bot for norbertushabicht@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "sign_in",
+    "status": "started",
+    "timestamp": "2025-08-31T20:59:15.036771",
+    "details": "Login for norbertushabicht@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "sign_in",
+    "status": "success",
+    "timestamp": "2025-08-31T20:59:21.000497",
+    "details": "Signed in as norbertushabicht@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "started",
+    "timestamp": "2025-08-31T20:59:21.002498",
+    "details": "Browsing 5 products",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "error",
+    "timestamp": "2025-08-31T20:59:23.009196",
+    "details": "Browsing failed",
+    "error": "Page.goto: net::ERR_ABORTED at https://www.amazon.de/s?k=amazon+basics\nCall log:\nnavigating to \"https://www.amazon.de/s?k=amazon+basics\", waiting until \"load\"\n",
+    "screenshot": "browse_products_error_20250831_205921.png"
+  },
+  {
+    "step": "bot_execution",
+    "status": "error",
+    "timestamp": "2025-08-31T20:59:24.920410",
+    "details": "Bot failed for norbertushabicht@gmail.com",
+    "error": "Page.goto: net::ERR_ABORTED at https://www.amazon.de/s?k=amazon+basics\nCall log:\nnavigating to \"https://www.amazon.de/s?k=amazon+basics\", waiting until \"load\"\n",
+    "screenshot": ""
+  },
+  {
+    "step": "bot_start",
+    "status": "started",
+    "timestamp": "2025-08-31T20:59:24.922411",
+    "details": "Starting bot for dorflerhagen@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "sign_in",
+    "status": "started",
+    "timestamp": "2025-08-31T20:59:27.252533",
+    "details": "Login for dorflerhagen@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "sign_in",
+    "status": "success",
+    "timestamp": "2025-08-31T20:59:51.900786",
+    "details": "Signed in as dorflerhagen@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "started",
+    "timestamp": "2025-08-31T20:59:51.903783",
+    "details": "Browsing 5 products",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "error",
+    "timestamp": "2025-08-31T21:00:35.419732",
+    "details": "Browsing failed",
+    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.amazon.de/s?k=amazon+basics\", waiting until \"load\"\n",
+    "screenshot": "browse_products_error_20250831_210021.png"
+  },
+  {
+    "step": "bot_execution",
+    "status": "error",
+    "timestamp": "2025-08-31T21:00:48.609798",
+    "details": "Bot failed for dorflerhagen@gmail.com",
+    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.amazon.de/s?k=amazon+basics\", waiting until \"load\"\n",
+    "screenshot": ""
+  },
+  {
+    "step": "bot_start",
+    "status": "started",
+    "timestamp": "2025-08-31T21:00:48.611794",
+    "details": "Starting bot for weigandthassilo@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "sign_in",
+    "status": "started",
+    "timestamp": "2025-08-31T21:00:58.716538",
+    "details": "Login for weigandthassilo@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "sign_in",
+    "status": "success",
+    "timestamp": "2025-08-31T21:01:11.662807",
+    "details": "Signed in as weigandthassilo@gmail.com",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "started",
+    "timestamp": "2025-08-31T21:01:11.665808",
+    "details": "Browsing 5 products",
+    "error": "",
+    "screenshot": ""
+  },
+  {
+    "step": "browse_products",
+    "status": "error",
+    "timestamp": "2025-08-31T21:01:13.630237",
+    "details": "Browsing failed",
+    "error": "Page.goto: net::ERR_ABORTED at https://www.amazon.de/s?k=amazon+basics\nCall log:\nnavigating to \"https://www.amazon.de/s?k=amazon+basics\", waiting until \"load\"\n",
+    "screenshot": "browse_products_error_20250831_210111.png"
+  },
+  {
+    "step": "bot_execution",
+    "status": "error",
+    "timestamp": "2025-08-31T21:01:16.138854",
+    "details": "Bot failed for weigandthassilo@gmail.com",
+    "error": "Page.goto: net::ERR_ABORTED at https://www.amazon.de/s?k=amazon+basics\nCall log:\nnavigating to \"https://www.amazon.de/s?k=amazon+basics\", waiting until \"load\"\n",
+    "screenshot": ""
+  }
+]
