@@ -73,6 +73,7 @@ product_selector = '[data-asin]:not([data-asin=""])'
 add_to_wishlist_button_selector = "input#add-to-wishlist-button-submit"
 wishlist_name_input_selector = "input#list-name"
 wishlist_submit_button_selector = "input#wl-redesigned-create-list"
+reject_cookie_button_selector = "#sp-cc-rejectall-link"
 
 # cancel prime page selectors
 cancel_prime_button_selector = "#actions-cx-end-of-contract-cancel-button"
@@ -147,6 +148,9 @@ def browse_products(page):
             log_step("browse_products", "browsing", f"Product {product_code}")
             print(f"Browsing product {product_code}")
             if i in product_indices:
+                if page.is_visible(reject_cookie_button_selector):
+                    page.click(reject_cookie_button_selector)
+                    sleep(page)
                 page.click(add_to_wishlist_button_selector)
                 sleep(page)
                 if page.get_by_role("span", name="This item was already in"):
